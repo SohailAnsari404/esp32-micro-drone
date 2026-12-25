@@ -3,7 +3,7 @@
 A fully custom-built micro-drone featuring a hand-soldered Electronic Speed Controller (ESC), a 3D-printed frame, and a custom handheld transmitter using low-latency ESP-NOW communication.
 
 ## 📸 Project Showcase
-*(Note: Drag and drop 1-2 photos of your drone, transmitter, or perfboard circuits here later!)*
+![Custom ESP32 Micro-Drone](media/photo.jpg)
 
 ## ⚙️ Hardware Specifications
 ### Flight Controller & Drone
