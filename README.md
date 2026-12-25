@@ -5,21 +5,29 @@ A fully custom-built micro-drone featuring a hand-soldered Electronic Speed Cont
 ## 📸 Project Showcase
 ![Custom ESP32 Micro-Drone](esp32-micro-drone/Media/photo.jpg)
 
-## ⚙️ Hardware Specifications
+## 🛠️ Components Used
+
 ### Flight Controller & Drone
-- **MCU:** ESP32 WROOM-32 DevKit V1
-- **Motors & Props:** 720 Coreless Brushed Motors (7mm x 20mm) with 55mm propellers
-- **Sensors:** MPU6050 (6-Axis Gyroscope/Accelerometer)
-- **Power:** 1S 600mAh LiPo battery with XT30 connector
-- **Custom ESC:** Hand-soldered perfboard circuit using AO3400 MOSFETs, flyback diodes, 100Ω gate resistors, and 10KΩ gate-to-ground pulldown resistors for reliable switching.
-- **Voltage Regulation:** Custom 5V boost converter circuit for MCU and sensor power.
+- **Microcontroller:** ESP32 WROOM-32 DevKit V1
+- **Motors:** 4x 720 Coreless Brushed Motors (7mm diameter, 20mm length)
+- **Propellers:** 4x 55mm propellers
+- **Sensors:** 1x MPU6050 (6-Axis Gyroscope/Accelerometer)
+- **Custom ESC:** Hand-soldered perfboard circuit using AO3400 MOSFETs, flyback diodes, 100Ω gate resistors, and 10KΩ gate-to-ground pulldown resistors.
+- **Connectors:** XT30 power connectors
 
 ### Custom Transmitter
-- **MCU:** ESP32 WROOM-32 DevKit V1
-- **Controls:** 2x Analog Joystick Modules, 2x Toggle Switches, 2x Potentiometers
-- **Power:** 2S Li-Ion cell stepped down to 5V using a Mini360 buck converter
-- **Charging:** TP4056 charging module for safe battery management
+- **Microcontroller:** ESP32 WROOM-32 DevKit V1
+- **Inputs:** 2x Analog Joystick Modules, 2x Toggle Switches, 2x Potentiometers
+- **Prototyping:** Custom perfboard layout with through-hole and SMD soldering
 
+### Power Management
+- **Drone Power:** 1S 600mAh LiPo battery with custom 5V boost converter circuit
+- **Transmitter Power:** 2S Li-Ion cell with Mini360 buck converter (stepped down to 5V)
+- **Charging:** TP4056 charging module with battery protection
+
+### Mechanical
+- **CAD Software:** Onshape
+- **Manufacturing:** 3D printed custom frame in PETG using Bambu Lab A1 Mini
 ## 📡 Wireless Communication
 - **Protocol:** ESP-NOW (Peer-to-peer, connectionless Wi-Fi protocol for ultra-low latency)
 - **Firmware Sources:** 
